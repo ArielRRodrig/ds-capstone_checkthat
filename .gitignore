@@ -136,3 +136,15 @@ models/*
 
 #config file has sensitive data
 .mlflow_uri
+
+CLAUDE.md
+
+# macOS
+.DS_Store
+
+# MLflow local server stores
+mlflow.db
+mlartifacts/
+
+data/check-covid/
+data/*.tsv
