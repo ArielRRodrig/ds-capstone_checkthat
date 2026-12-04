@@ -1,6 +1,8 @@
 # Detecting check-worthy claims in COVID-19 tweets — CheckThat! 2022, Task 1A (English)
 
-Data-science bootcamp capstone. Given a tweet about COVID-19, predict whether it contains a claim
+**About this repository:** This was a three-person data science bootcamp capstone. This repository is my independent publication of my own contribution; it does not include my teammates' work and is not the official team repository.
+
+Given a tweet about COVID-19, predict whether it contains a claim
 **worth fact-checking**. The task comes from the [CLEF-2022 CheckThat! Lab, Task 1A](https://ceur-ws.org/Vol-3180/paper-28.pdf)
 (Nakov et al., 2022). It is a binary, imbalanced problem (≈ 21 % positive), and the official metric is the
 **F1 score of the positive class**.
