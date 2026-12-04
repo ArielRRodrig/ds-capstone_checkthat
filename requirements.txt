@@ -1,5 +1,10 @@
-matplotlib==3.7.1
-numpy==1.24.3
-pandas==2.0.1
-scikit-learn==1.2.2
-statsmodels==0.14.0
+# Final model pipeline only (training, inference, tracking).
+# The deep-learning notebooks (TensorFlow/Keras, SetFit, MarianMT, gensim) ran on Kaggle and are not covered here.
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+torch==2.15.0
+sentence-transformers==6.3.0
+joblib==1.6.0
+python-dotenv==1.2.4
+mlflow==3.18.0
